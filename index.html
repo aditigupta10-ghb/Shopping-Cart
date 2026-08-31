@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛒 Shopping Cart</h1>
+
+        <p class="subtitle">
+            Add products and manage their quantities
+        </p>
+
+
+        <!-- Products -->
+
+        <div class="products">
+
+            <div class="product">
+
+                <h2>💻 Laptop</h2>
+
+                <p>Price: ₹50,000</p>
+
+                <button onclick="addItem('Laptop', 50000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="product">
+
+                <h2>🖱️ Mouse</h2>
+
+                <p>Price: ₹500</p>
+
+                <button onclick="addItem('Mouse', 500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="product">
+
+                <h2>⌨️ Keyboard</h2>
+
+                <p>Price: ₹1,500</p>
+
+                <button onclick="addItem('Keyboard', 1500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="product">
+
+                <h2>🎧 Headphones</h2>
+
+                <p>Price: ₹2,000</p>
+
+                <button onclick="addItem('Headphones', 2000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Cart -->
+
+        <div class="cart-box">
+
+            <div class="cart-heading">
+
+                <h2>Your Cart</h2>
+
+                <span id="cartCount">0 Items</span>
+
+            </div>
+
+
+            <ul id="cart"></ul>
+
+
+            <div id="emptyCart">
+                Your cart is empty 🛒
+            </div>
+
+
+            <!-- Total -->
+
+            <div class="cart-footer">
+
+                <h2 id="total">
+                    Total: ₹0
+                </h2>
+
+                <div class="actions">
+
+                    <button
+                        class="clear-btn"
+                        onclick="clearCart()">
+                        Clear Cart
+                    </button>
+
+                    <button
+                        class="checkout-btn"
+                        onclick="checkout()">
+                        Checkout
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
